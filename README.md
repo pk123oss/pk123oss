@@ -1,4 +1,18 @@
 <div align="center">
+  <a href="https://github.com/pk123oss">
+    <img src="https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-0EA5E9?style=for-the-badge" alt="简体中文" />
+  </a>
+  <a href="https://github.com/pk123oss/pk123oss/blob/main/README.en.md">
+    <img src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7_English-Switch-334155?style=for-the-badge" alt="English" />
+  </a>
+  <a href="https://github.com/pk123oss/pk123oss/blob/main/README.yue.md">
+    <img src="https://img.shields.io/badge/%F0%9F%87%AD%F0%9F%87%B0_%E7%B2%B5%E8%AA%9E_%2F_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E5%88%87%E6%8F%9B-334155?style=for-the-badge" alt="粵語 / 繁體中文" />
+  </a>
+</div>
+
+<br />
+
+<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=205&section=header&text=Hi%2C%20I'm%20%E6%BD%98%E6%81%BA%20(pkinter)%20%F0%9F%91%8B&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Algorithm%20Engineer%20%7C%20Multimodal%20AI%20%C2%B7%20LLM%20Apps%20%C2%B7%20Industrial%20AIOps&descAlignY=62&descSize=16&animation=fadeIn" width="100%" />
 </div>
 
