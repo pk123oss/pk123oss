@@ -96,40 +96,34 @@
 
 ---
 
-## 🧩 Experience & Tech Bento
+## 🧩 Profile &amp; Served Clients
 
 <table width="100%">
   <tr>
-    <!-- Left Bento -->
-    <td width="55%" valign="top">
-      <h3>💼 Experience &amp; Education</h3>
-      <p><b>🔹 Shenzhen Guoguan Intelligence · Algorithm Engineer</b> <sub>(2026.06 - Present)</sub><br/>
-      • <b>Psychological Multimodal Fusion</b>: VAD-aware &amp; gated attention across audio/face/eye streams; deployed across <b>Haidian, Yunnan Border &amp; 20+ Shenzhen schools</b><br/>
-      • <b>Concurrent Feature Pipeline</b>: Plugin face/audio/pose extractors with shared thread-pool decoding, cross-process mutex locks &amp; GPU cache release</p>
-      <p><b>🔹 Shenzhen Borco System · AI Data Engineer</b> <sub>(2025.04 - 2026.06)</sub><br/>
-      • <b>Industrial Robot AIOps</b>: Deployed at <b>Tsinghua &amp; Tianjin University</b> for fault prediction &amp; diagnosis<br/>
-      • <b>University RAG Platform</b> (<a href="https://github.com/pk123oss/LLM_app"><code>LLM_app</code></a>): <code>FastGPT + Qwen</code> serving <b>40+ universities (2,000+ peak DAU)</b></p>
-      <p><b>🔹 Quant Research</b>: <a href="https://github.com/pk123oss/Quantitative-trading-analysis-platform-based-on-deep-learning-public-opinion-detection">DL + Dify Sentiment Stock System</a> (7-layer DNN + Dynamic LSTM, <b>25.5%</b> annualized excess return)</p>
+    <!-- Left Bento (38%): Simplified Executive Resume -->
+    <td width="38%" valign="top">
+      <h3>💼 Experience &amp; Honors</h3>
+      <p><b>🔹 Guoguan Intelligence · Algorithm Engineer</b> <sub>(2026–Now)</sub><br/>
+      <sub>Multimodal psychological AI &amp; concurrent feature pipelines (deployed in Haidian, Yunnan Border &amp; 20+ schools)</sub></p>
+      <p><b>🔹 Borco System · AI Data Engineer</b> <sub>(2025–2026)</sub><br/>
+      <sub>Robot AIOps &amp; <a href="https://github.com/pk123oss/LLM_app">40+ Univ. RAG Platform</a> (<b>2,000+ DAU</b>)</sub></p>
+      <p><b>🔹 Quant AI</b>: <a href="https://github.com/pk123oss/Quantitative-trading-analysis-platform-based-on-deep-learning-public-opinion-detection">DNN+LSTM+LLM Alpha</a> <sub>(<b>+25.5%</b> excess return)</sub></p>
       <hr/>
-      <p>🎓 <b>UCAS SIAT</b> (Joint Program, Computer Control) &amp; <b>SAU</b> (B.Eng. in CS)<br/>
-      🏆 <b>UCAS Top 4% Scholarship</b> · <b>Huawei AI Top 10 (97.38)</b> · <b>Lanqiao C++ 2nd</b> · <b>SIAT Badminton 2nd</b></p>
+      <p>🎓 <b>UCAS SIAT</b> <sub>(Joint)</sub> · <b>Shenyang Aerospace Univ.</b><br/>
+      🏆 <b>UCAS Top 4%</b> · <b>Huawei AI Top 10</b> · <b>Lanqiao C++ 2nd</b></p>
+      <hr/>
+      <p><b>🧠 Core AI Domains</b><br/>
+      <code>32B→7B Distill</code> <code>LoRA</code> <code>LangGraph</code> <code>Ollama/GGUF</code> <code>RAG</code> <code>YOLOv8/11</code> <code>3D CNN</code> <code>RTMPose</code> <code>ESP32 IMU</code></p>
     </td>
-    <!-- Right Bento -->
-    <td width="45%" valign="top">
-      <h3>🛠️ Tech Stack Matrix</h3>
+    <!-- Right Bento (62%): Tech Stack Strip + GIANT 3x3 Client Endorsement Wall -->
+    <td width="62%" valign="top">
+      <h3>🛠️ Tech Stack &amp; Served Clients</h3>
       <p align="center">
-        <img src="https://skillicons.dev/icons?i=py,pytorch,cpp,fastapi,vue,opencv,sklearn,linux,docker,git,arduino,vscode&perline=6&theme=dark" alt="Skill Icons" />
+        <img src="https://skillicons.dev/icons?i=py,pytorch,cpp,fastapi,vue,opencv,sklearn,linux,docker,git,arduino,vscode&perline=12&theme=dark" width="100%" alt="Skill Icons" />
       </p>
-      <h4>🏛️ Served Clients &amp; Institutions</h4>
       <p align="center">
         <img src="./assets/clients-en.png" alt="Served Clients: Tsinghua University, Tianjin University, Shenzhen University, Lenovo Auto, PetroChina, Shenzhen Prison, UCAS, SUAT Shenzhen, Meituan Rider" width="100%" />
       </p>
-      <p><b>🧠 LLM &amp; Agentic AI</b><br/>
-      <code>32B→7B Distillation</code> <code>LoRA / SFT</code> <code>LangGraph</code> <code>Ollama / GGUF</code> <code>FastGPT / Dify</code> <code>RAG</code></p>
-      <p><b>👁️ Multimodal &amp; 3D Vision</b><br/>
-      <code>YOLOv8 / YOLO11-Seg</code> <code>3D CNN / StableBN3D</code> <code>RTMPose / RTMW</code> <code>VAD &amp; Gated Attention</code></p>
-      <p><b>⚡ Systems &amp; Edge Hardware</b><br/>
-      <code>ESP32-C3 BLE IMU</code> <code>AMP / TF32</code> <code>Cross-Process Mutex</code> <code>SSE / WebSocket</code> <code>PCA / Stats</code></p>
     </td>
   </tr>
 </table>
