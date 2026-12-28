@@ -120,6 +120,10 @@
       <p align="center">
         <img src="https://skillicons.dev/icons?i=py,pytorch,cpp,fastapi,vue,opencv,sklearn,linux,docker,git,arduino,vscode&perline=6&theme=dark" alt="Skill Icons" />
       </p>
+      <h4>🏛️ Served Clients &amp; Institutions</h4>
+      <p align="center">
+        <img src="./assets/clients-en.png" alt="Served Clients: Tsinghua University, Tianjin University, Shenzhen University, Lenovo Auto, PetroChina, Shenzhen Prison, UCAS, SUAT Shenzhen, Meituan Rider" width="100%" />
+      </p>
       <p><b>🧠 LLM &amp; Agentic AI</b><br/>
       <code>32B→7B Distillation</code> <code>LoRA / SFT</code> <code>LangGraph</code> <code>Ollama / GGUF</code> <code>FastGPT / Dify</code> <code>RAG</code></p>
       <p><b>👁️ Multimodal &amp; 3D Vision</b><br/>
