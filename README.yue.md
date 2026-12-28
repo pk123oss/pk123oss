@@ -96,40 +96,34 @@
 
 ---
 
-## 🧩 履歷與技術矩陣 · Experience & Tech Bento
+## 🧩 履歷與合作甲方 · Profile &amp; Served Clients
 
 <table width="100%">
   <tr>
-    <!-- Left Bento -->
-    <td width="55%" valign="top">
-      <h3>💼 工作經歷 &amp; 教育背景</h3>
-      <p><b>🔹 深圳國關智能有限公司 · 算法工程師</b> <sub>(2026.06 - 至今)</sub><br/>
-      • <b>心理多模態評估模型</b>：VAD 感知注意力 + 門控注意力融合音／面／眼三模態，已投產於 <b>海淀全區、雲南邊檢、深圳 20+ 中學</b><br/>
-      • <b>插件化並發提取工作流</b>：人臉／音頻／姿態統一時序輸出，線程池共享解碼、跨進程重模型互斥鎖同 GPU 顯存釋放</p>
-      <p><b>🔹 深圳博科系統有限公司 · AI 數據工程師</b> <sub>(2025.04 - 2026.06)</sub><br/>
-      • <b>工業大數據智能運維</b>：<b>清華大學、天津大學</b> 投產項目，機械人實時採集與神經網絡故障預警診斷<br/>
-      • <b>高校智能問答助手</b> (<a href="https://github.com/pk123oss/LLM_app"><code>LLM_app</code></a>)：<code>FastGPT + Qwen</code> 搭建私有化 RAG，服務 <b>40+ 高校，日活峰值 2,000+</b></p>
-      <p><b>🔹 量化研究</b>：<a href="https://github.com/pk123oss/Quantitative-trading-analysis-platform-based-on-deep-learning-public-opinion-detection">深度學習+Dify輿情選股系統</a>（7層DNN+動態LSTM，樣本外年化超額 <b>25.5%</b>）</p>
+    <!-- Left Bento (38%): Simplified Executive Resume -->
+    <td width="38%" valign="top">
+      <h3>💼 履歷與榮譽</h3>
+      <p><b>🔹 深圳國關智能 · 算法工程師</b> <sub>(2026–至今)</sub><br/>
+      <sub>多模態心理融合模型 &amp; 高並發特徵流（海淀／雲南邊檢／深圳 20+ 校投產）</sub></p>
+      <p><b>🔹 深圳博科系統 · AI 數據工程師</b> <sub>(2025–2026)</sub><br/>
+      <sub>機械人預測運維 &amp; <a href="https://github.com/pk123oss/LLM_app">40+高校 RAG 問答</a>（日活 <b>2,000+</b>）</sub></p>
+      <p><b>🔹 量化研究</b>：<a href="https://github.com/pk123oss/Quantitative-trading-analysis-platform-based-on-deep-learning-public-opinion-detection">DNN+LSTM+輿情選股</a> <sub>(年化超額 <b>25.5%</b>)</sub></p>
       <hr/>
-      <p>🎓 <b>中科院深圳先進院</b>（計算機控制 · 本科聯培） &amp; <b>瀋陽航空航天大學</b>（計算機本科）<br/>
-      🏆 <b>國科大獎學金(前4%)</b> · <b>華為AI大賽十強(97.38)</b> · <b>藍橋盃C++省二</b> · <b>先進院羽球男單亞軍</b></p>
+      <p>🎓 <b>中科院深圳先進院</b> <sub>(聯培)</sub> · <b>瀋陽航空航天大學</b><br/>
+      🏆 <b>國科大前4%獎學金</b> · <b>華為AI十強</b> · <b>藍橋盃省二</b></p>
+      <hr/>
+      <p><b>🧠 核心算法專長</b><br/>
+      <code>32B→7B蒸餾</code> <code>LoRA</code> <code>LangGraph</code> <code>Ollama/GGUF</code> <code>RAG</code> <code>YOLOv8/11</code> <code>3D CNN</code> <code>RTMPose</code> <code>ESP32 IMU</code></p>
     </td>
-    <!-- Right Bento -->
-    <td width="45%" valign="top">
-      <h3>🛠️ 技術棧圖標牆 · Tech Stack</h3>
+    <!-- Right Bento (62%): Tech Stack Strip + GIANT 3x3 Client Endorsement Wall -->
+    <td width="62%" valign="top">
+      <h3>🛠️ 技術棧 &amp; 服務落地甲方 · Tech &amp; Clients</h3>
       <p align="center">
-        <img src="https://skillicons.dev/icons?i=py,pytorch,cpp,fastapi,vue,opencv,sklearn,linux,docker,git,arduino,vscode&perline=6&theme=dark" alt="Skill Icons" />
+        <img src="https://skillicons.dev/icons?i=py,pytorch,cpp,fastapi,vue,opencv,sklearn,linux,docker,git,arduino,vscode&perline=12&theme=dark" width="100%" alt="Skill Icons" />
       </p>
-      <h4>🏛️ 服務與投產甲方 · Served Clients</h4>
       <p align="center">
         <img src="./assets/clients-yue.png" alt="服務與投產甲方：清華大學、天津大學、深圳大學、聯想汽車、中國石油、深圳監獄、中國科學院大學、深圳理工大學、美團騎手" width="100%" />
       </p>
-      <p><b>🧠 大模型與智能體</b><br/>
-      <code>32B→7B 白盒蒸餾</code> <code>LoRA / SFT</code> <code>LangGraph</code> <code>Ollama / GGUF</code> <code>FastGPT / Dify</code> <code>RAG 溯源</code></p>
-      <p><b>👁️ 多模態與三維視覺</b><br/>
-      <code>YOLOv8 / YOLO11-Seg</code> <code>3D CNN / StableBN3D</code> <code>RTMPose / RTMW</code> <code>VAD &amp; 門控注意力</code></p>
-      <p><b>⚡ 高並發與邊緣硬件</b><br/>
-      <code>ESP32-C3 BLE IMU</code> <code>AMP / TF32</code> <code>跨進程互斥鎖</code> <code>SSE / WebSocket</code> <code>PCA / 統計檢驗</code></p>
     </td>
   </tr>
 </table>
