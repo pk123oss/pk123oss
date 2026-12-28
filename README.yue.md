@@ -120,6 +120,10 @@
       <p align="center">
         <img src="https://skillicons.dev/icons?i=py,pytorch,cpp,fastapi,vue,opencv,sklearn,linux,docker,git,arduino,vscode&perline=6&theme=dark" alt="Skill Icons" />
       </p>
+      <h4>🏛️ 服務與投產甲方 · Served Clients</h4>
+      <p align="center">
+        <img src="./assets/clients-yue.png" alt="服務與投產甲方：清華大學、天津大學、深圳大學、聯想汽車、中國石油、深圳監獄、中國科學院大學、深圳理工大學、美團騎手" width="100%" />
+      </p>
       <p><b>🧠 大模型與智能體</b><br/>
       <code>32B→7B 白盒蒸餾</code> <code>LoRA / SFT</code> <code>LangGraph</code> <code>Ollama / GGUF</code> <code>FastGPT / Dify</code> <code>RAG 溯源</code></p>
       <p><b>👁️ 多模態與三維視覺</b><br/>
